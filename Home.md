@@ -12,7 +12,7 @@ Bacon ipsum dolor amet tail pig shankle, turkey sirloin picanha filet mignon fat
 
 You should use Edit board dialog to set background. You will find it from both workspace view and board view!
 
-
+![](test)
 
 
  
